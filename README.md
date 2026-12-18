@@ -1,15 +1,19 @@
 <div align="center">
 
-# ✂️ ConnectBarber
+<img src="assets/logo.png" alt="ConnectBarber" width="96">
 
-### A barbearia organizada do primeiro horário ao fechamento do caixa.
+# ConnectBarber
+
+**A barbearia organizada do primeiro horário ao fechamento do caixa.**
 
 Sistema completo de gestão para barbearias: agenda, comandas, caixa, financeiro, clube de assinaturas,
 página própria de agendamento e uma **atendente de IA no WhatsApp** que marca, remarca e cancela horários sozinha.
 
-![Status](https://img.shields.io/badge/status-em%20produção-2ea043?style=for-the-badge)
-![Plataforma](https://img.shields.io/badge/web%20%2B%20celular-sem%20instalação-1f6feb?style=for-the-badge)
-![Idioma](https://img.shields.io/badge/feito%20no-Brasil%20🇧🇷-e11d2a?style=for-the-badge)
+<br>
+
+![Status](https://img.shields.io/badge/STATUS-EM%20PRODUÇÃO-E10600?style=flat-square&labelColor=0B1F44)
+![Acesso](https://img.shields.io/badge/ACESSO-NAVEGADOR%20E%20CELULAR-E10600?style=flat-square&labelColor=0B1F44)
+![IA](https://img.shields.io/badge/IA-WHATSAPP%20COM%20ÁUDIO-E10600?style=flat-square&labelColor=0B1F44)
 
 <br>
 
@@ -19,7 +23,7 @@ página própria de agendamento e uma **atendente de IA no WhatsApp** que marca,
 
 ---
 
-## 📌 Sobre
+## Sobre
 
 O **ConnectBarber** nasceu dentro de uma barbearia de verdade, para resolver problemas do dia a dia:
 horário vago que ninguém preenche, cliente que esquece o compromisso, caixa que não bate no fim do dia
@@ -32,36 +36,52 @@ e sua página pública com a própria identidade visual.
 
 ---
 
-## ✨ O que o sistema faz
+## O que o sistema faz
 
-| | Módulo | Destaques |
-|:-:|---|---|
-| 📅 | **Agenda** | Agenda por profissional, fila presencial, feriados, bloqueios e encaixes |
-| 🧾 | **Comandas e Caixa** | Abertura e fechamento com conferência da gaveta, várias formas de pagamento |
-| 💰 | **Financeiro** | Contas a pagar e receber, comissões, conciliação bancária e balanço |
-| ❤️ | **Saúde da Barbearia** | Indicadores automáticos com alerta do que precisa de atenção |
-| 🔁 | **Clube de assinaturas** | Planos mensais, cobrança recorrente, inadimplência e recebíveis |
-| 🤖 | **Connect IA** | Atendente no WhatsApp que conversa como gente, entende áudio e agenda sozinha |
-| 🌐 | **Página da barbearia** | Site próprio com agendamento online em menos de 1 minuto |
-| 👥 | **Clientes** | Histórico, aniversariantes, fidelidade e recompras |
-| 📦 | **Estoque** | Alerta de reposição, previsão de quando vai acabar e custo de compra |
-| 🏆 | **Liga Connect** | Metas, ranking e moedas de bonificação para a equipe |
-| 📊 | **Relatórios** | Faturamento, lucro, atendimentos e mais, com exportação em PDF, Excel e CSV |
-| 🏢 | **Várias unidades** | Filiais, usuários, perfis de acesso e auditoria |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Operação</h4>
+      <b>Agenda</b> por profissional, fila presencial, feriados, bloqueios e encaixes<br><br>
+      <b>Comandas e caixa</b> com abertura, fechamento e conferência da gaveta<br><br>
+      <b>Página da barbearia</b> com agendamento online em menos de 1 minuto
+    </td>
+    <td width="50%" valign="top">
+      <h4>Financeiro</h4>
+      <b>Contas a pagar e receber</b>, comissões, conciliação bancária e balanço<br><br>
+      <b>Saúde da Barbearia</b>: indicadores automáticos e alerta do que precisa de atenção<br><br>
+      <b>Relatórios</b> com exportação em PDF, Excel e CSV
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Clientes e recorrência</h4>
+      <b>Clube de assinaturas</b> com cobrança recorrente, inadimplência e recebíveis<br><br>
+      <b>Clientes</b> com histórico, aniversariantes, fidelidade e recompras<br><br>
+      <b>Connect IA</b>: atendente no WhatsApp que conversa como gente
+    </td>
+    <td width="50%" valign="top">
+      <h4>Equipe e gestão</h4>
+      <b>Liga Connect</b>: metas, ranking e moedas de bonificação<br><br>
+      <b>Estoque inteligente</b> com previsão de quando cada item vai acabar<br><br>
+      <b>Várias unidades</b>, perfis de acesso e auditoria
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🤖 Connect IA, a atendente de WhatsApp
+## Connect IA, a atendente de WhatsApp
 
 A IA atende os clientes da barbearia no WhatsApp **com conversa natural**, sem menu de "digite 1, 2 ou 3".
 
-- 💬 Cumprimenta pelo nome ("Opa, boa tarde, Marcos! Tudo certo?") e não pergunta o que já sabe
-- 🎤 **Entende mensagens de áudio**
-- 📆 Marca, remarca e cancela horários direto na agenda
-- 🔔 Envia lembretes de véspera, parabéns no aniversário e convites para quem sumiu
-- ♻️ Oferece automaticamente as vagas que abriram por cancelamento
-- 🐢 Envia mensagens com intervalos variados, no ritmo de uma pessoa
-- 🙋 A equipe pode assumir qualquer conversa a hora que quiser
+- **Chama pelo nome**: cumprimenta ("Opa, boa tarde, Marcos! Tudo certo?") e não pergunta o que já sabe
+- **Entende áudio**: o cliente manda mensagem de voz e ela responde normalmente
+- **Agenda sozinha**: marca, remarca e cancela horários direto na agenda
+- **Lembra e reativa**: envia lembretes de véspera, parabéns no aniversário e convites para quem sumiu
+- **Recupera vagas**: oferece automaticamente as vagas que abriram por cancelamento
+- **Ritmo humano**: intervalos variados entre as mensagens, como uma pessoa digitando
+- **Equipe no controle**: pode assumir qualquer conversa a hora que quiser
 
 <p align="center">
   <img src="prints/11-connect-ia-conversas.png" alt="Conversas da Connect IA" width="900">
@@ -73,7 +93,7 @@ A IA atende os clientes da barbearia no WhatsApp **com conversa natural**, sem m
 
 ---
 
-## 🖼️ Telas
+## Telas
 
 ### Operação do dia a dia
 
@@ -121,7 +141,7 @@ A IA atende os clientes da barbearia no WhatsApp **com conversa natural**, sem m
 
 ---
 
-## 🌐 Página da barbearia e agendamento online
+## Página da barbearia e agendamento online
 
 Cada barbearia ganha uma página própria para divulgar no Instagram e no WhatsApp. O cliente escolhe
 o serviço, o profissional e o horário, e o agendamento cai direto na agenda.
@@ -138,7 +158,7 @@ o serviço, o profissional e o horário, e o agendamento cai direto na agenda.
 
 ---
 
-## 🚀 Site comercial
+## Site comercial
 
 <p align="center">
   <img src="prints/31-site.png" alt="Site do ConnectBarber" width="900">
@@ -147,6 +167,8 @@ o serviço, o profissional e o horário, e o agendamento cai direto na agenda.
 ---
 
 <div align="center">
+
+<img src="assets/logo.png" alt="" width="40"><br><br>
 
 **ConnectBarber**: gestão, agendamento e crescimento para barbearias.
 
